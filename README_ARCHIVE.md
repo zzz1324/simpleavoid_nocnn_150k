@@ -7,9 +7,11 @@ No remote is configured and nothing is pushed online.
 
 - Included:
   - Source code and configuration files in this project root.
-  - Two selected model checkpoints under `artifacts/models/`:
+  - Curated DRL checkpoints under `artifacts/models/`:
     - `stage3_260k.zip`
     - `stage4_380k.zip`
+  - `stage4_380k.zip` is the canonical final handoff model.
+  - `stage3_260k.zip` is kept only as a legacy comparison baseline.
 - Excluded:
   - `CityEnviron/`
   - `SimpleAvoid/`
@@ -37,3 +39,4 @@ Expected:
 - `git status` clean (after commit)
 - no tracked files from `CityEnviron/`, `SimpleAvoid/`, `logs/`
 - only the two checkpoint zips and `MANIFEST.json` under `artifacts/models/`.
+- intermediate training checkpoints under `logs/SimpleAvoid/*/models/` are not part of the archive contract.

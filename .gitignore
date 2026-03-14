@@ -8,6 +8,7 @@ logs/
 # Python cache
 __pycache__/
 scripts/**/__pycache__/
+drl_stack/**/__pycache__/
 *.pyc
 
 # Temporary files
@@ -20,3 +21,6 @@ Thumbs.db
 
 # Keep archive model scope explicit
 model_sb3.zip
+
+# A* generated map artifacts
+astar_stack/maps/generated/

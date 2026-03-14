@@ -3,7 +3,7 @@
     "SettingsVersion":  1.2,
     "SimMode":  "Multirotor",
     "ViewMode":  "FlyWithMe",
-    "ClockSpeed":  20,
+    "ClockSpeed":  1,
     "SubWindows":  [
                        {
                            "WindowID":  0,

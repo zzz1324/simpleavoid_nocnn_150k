@@ -1,7 +1,7 @@
 ﻿使用说明（SimpleAvoid No_CNN 150k 模型）
 
 1) 必要文件：
-- model_sb3.zip  (模型)
+- artifacts/models/stage4_380k.zip  (默认最终模型)
 - train_config.ini (训练配置)
 
 2) 运行前提：
@@ -27,7 +27,7 @@ env = gym.make('airsim-env-v0')
 env.set_config(cfg)
 
 # 加载模型
-model = SAC.load('model_sb3.zip', env=env, device='cpu')
+model = SAC.load('artifacts/models/stage4_380k.zip', env=env, device='cpu')
 
 obs = env.reset()
 for _ in range(200):

@@ -1,0 +1,273 @@
+{
+  "schema_name": "map_layer_manifest",
+  "schema_version": "1.0.0",
+  "map_id": "city_environ",
+  "profile_id": "city_environ_default",
+  "coordinate_contract_id": "airsim_planar_fixed_altitude_v1",
+  "coordinate_contract_path": "planning_foundation/contracts/coordinate_contract.v1.json",
+  "expected_altitudes_m": [
+    40.0,
+    60.0,
+    80.0,
+    100.0
+  ],
+  "available_altitudes_m": [
+    40.0,
+    60.0,
+    80.0,
+    100.0
+  ],
+  "missing_altitudes_m": [],
+  "bounds_world_xy_m": {
+    "x_min": -240.0,
+    "x_max": 340.0,
+    "y_min": -240.0,
+    "y_max": 240.0
+  },
+  "occupancy_layers": [
+    {
+      "layer_id": "city_depthscan_full_z40_res4",
+      "source_meta_path": "astar_stack/maps/generated/city_depthscan_full_z40_res4.meta.json",
+      "altitude_m": 40.0,
+      "method": "depth_scan_slice",
+      "resolution_m": 4.0,
+      "inflate_m": 3.0,
+      "bounds_world_xy_m": {
+        "x_min": -240.0,
+        "x_max": 340.0,
+        "y_min": -240.0,
+        "y_max": 240.0
+      },
+      "grid_size_cells": {
+        "width": 146,
+        "height": 121
+      },
+      "occupied_ratio_final": 0.3035774827003479,
+      "occupied_ratio_raw": 0.1430431306362152,
+      "unknown_ratio_raw": 0.000849088653922081,
+      "usable_for_planning": true,
+      "recommended_for_altitude": true,
+      "artifact_paths": {
+        "npz": "astar_stack/maps/generated/city_depthscan_full_z40_res4.npz",
+        "png": "astar_stack/maps/generated/city_depthscan_full_z40_res4.png",
+        "debug_png": "astar_stack/maps/generated/city_depthscan_full_z40_res4.debug.png"
+      }
+    },
+    {
+      "layer_id": "city_depthscan_full_z60_res4",
+      "source_meta_path": "astar_stack/maps/generated/city_depthscan_full_z60_res4.meta.json",
+      "altitude_m": 60.0,
+      "method": "depth_scan_slice",
+      "resolution_m": 4.0,
+      "inflate_m": 3.0,
+      "bounds_world_xy_m": {
+        "x_min": -240.0,
+        "x_max": 340.0,
+        "y_min": -240.0,
+        "y_max": 240.0
+      },
+      "grid_size_cells": {
+        "width": 146,
+        "height": 121
+      },
+      "occupied_ratio_final": 0.21272501349449158,
+      "occupied_ratio_raw": 0.09521114081144333,
+      "unknown_ratio_raw": 0.0,
+      "usable_for_planning": true,
+      "recommended_for_altitude": true,
+      "artifact_paths": {
+        "npz": "astar_stack/maps/generated/city_depthscan_full_z60_res4.npz",
+        "png": "astar_stack/maps/generated/city_depthscan_full_z60_res4.png",
+        "debug_png": "astar_stack/maps/generated/city_depthscan_full_z60_res4.debug.png"
+      }
+    },
+    {
+      "layer_id": "city_depthscan_demo_z80_res4",
+      "source_meta_path": "astar_stack/maps/generated/city_depthscan_demo_z80_res4.meta.json",
+      "altitude_m": 80.0,
+      "method": "depth_scan_slice",
+      "resolution_m": 4.0,
+      "inflate_m": 3.0,
+      "bounds_world_xy_m": {
+        "x_min": 40.0,
+        "x_max": 320.0,
+        "y_min": 0.0,
+        "y_max": 240.0
+      },
+      "grid_size_cells": {
+        "width": 71,
+        "height": 61
+      },
+      "occupied_ratio_final": 0.2530593276023865,
+      "occupied_ratio_raw": 0.11198337376117706,
+      "unknown_ratio_raw": 0.008773955516517162,
+      "usable_for_planning": true,
+      "recommended_for_altitude": false,
+      "artifact_paths": {
+        "npz": "astar_stack/maps/generated/city_depthscan_demo_z80_res4.npz",
+        "png": "astar_stack/maps/generated/city_depthscan_demo_z80_res4.png",
+        "debug_png": "astar_stack/maps/generated/city_depthscan_demo_z80_res4.debug.png"
+      }
+    },
+    {
+      "layer_id": "city_depthscan_full_z80_res4",
+      "source_meta_path": "astar_stack/maps/generated/city_depthscan_full_z80_res4.meta.json",
+      "altitude_m": 80.0,
+      "method": "depth_scan_slice",
+      "resolution_m": 4.0,
+      "inflate_m": 3.0,
+      "bounds_world_xy_m": {
+        "x_min": -240.0,
+        "x_max": 340.0,
+        "y_min": -240.0,
+        "y_max": 240.0
+      },
+      "grid_size_cells": {
+        "width": 146,
+        "height": 121
+      },
+      "occupied_ratio_final": 0.18159176409244537,
+      "occupied_ratio_raw": 0.07755009829998016,
+      "unknown_ratio_raw": 0.0,
+      "usable_for_planning": true,
+      "recommended_for_altitude": true,
+      "artifact_paths": {
+        "npz": "astar_stack/maps/generated/city_depthscan_full_z80_res4.npz",
+        "png": "astar_stack/maps/generated/city_depthscan_full_z80_res4.png",
+        "debug_png": "astar_stack/maps/generated/city_depthscan_full_z80_res4.debug.png"
+      }
+    },
+    {
+      "layer_id": "city_depthscan_full_z100_res4",
+      "source_meta_path": "astar_stack/maps/generated/city_depthscan_full_z100_res4.meta.json",
+      "altitude_m": 100.0,
+      "method": "depth_scan_slice",
+      "resolution_m": 4.0,
+      "inflate_m": 3.0,
+      "bounds_world_xy_m": {
+        "x_min": -240.0,
+        "x_max": 340.0,
+        "y_min": -240.0,
+        "y_max": 240.0
+      },
+      "grid_size_cells": {
+        "width": 146,
+        "height": 121
+      },
+      "occupied_ratio_final": 0.10313596576452255,
+      "occupied_ratio_raw": 0.05507754907011986,
+      "unknown_ratio_raw": 0.0,
+      "usable_for_planning": true,
+      "recommended_for_altitude": true,
+      "artifact_paths": {
+        "npz": "astar_stack/maps/generated/city_depthscan_full_z100_res4.npz",
+        "png": "astar_stack/maps/generated/city_depthscan_full_z100_res4.png",
+        "debug_png": "astar_stack/maps/generated/city_depthscan_full_z100_res4.debug.png"
+      }
+    }
+  ],
+  "raster_layers": [
+    {
+      "layer_id": "city_depthscan_full_z40_res4_preview",
+      "source_layer_id": "city_depthscan_full_z40_res4",
+      "kind": "occupancy_preview_binary",
+      "altitude_m": 40.0,
+      "bounds_world_xy_m": {
+        "x_min": -240.0,
+        "x_max": 340.0,
+        "y_min": -240.0,
+        "y_max": 240.0
+      },
+      "path": "astar_stack/maps/generated/city_depthscan_full_z40_res4.png",
+      "debug_path": "astar_stack/maps/generated/city_depthscan_full_z40_res4.debug.png"
+    },
+    {
+      "layer_id": "city_depthscan_full_z60_res4_preview",
+      "source_layer_id": "city_depthscan_full_z60_res4",
+      "kind": "occupancy_preview_binary",
+      "altitude_m": 60.0,
+      "bounds_world_xy_m": {
+        "x_min": -240.0,
+        "x_max": 340.0,
+        "y_min": -240.0,
+        "y_max": 240.0
+      },
+      "path": "astar_stack/maps/generated/city_depthscan_full_z60_res4.png",
+      "debug_path": "astar_stack/maps/generated/city_depthscan_full_z60_res4.debug.png"
+    },
+    {
+      "layer_id": "city_depthscan_demo_z80_res4_preview",
+      "source_layer_id": "city_depthscan_demo_z80_res4",
+      "kind": "occupancy_preview_binary",
+      "altitude_m": 80.0,
+      "bounds_world_xy_m": {
+        "x_min": 40.0,
+        "x_max": 320.0,
+        "y_min": 0.0,
+        "y_max": 240.0
+      },
+      "path": "astar_stack/maps/generated/city_depthscan_demo_z80_res4.png",
+      "debug_path": "astar_stack/maps/generated/city_depthscan_demo_z80_res4.debug.png"
+    },
+    {
+      "layer_id": "city_depthscan_full_z80_res4_preview",
+      "source_layer_id": "city_depthscan_full_z80_res4",
+      "kind": "occupancy_preview_binary",
+      "altitude_m": 80.0,
+      "bounds_world_xy_m": {
+        "x_min": -240.0,
+        "x_max": 340.0,
+        "y_min": -240.0,
+        "y_max": 240.0
+      },
+      "path": "astar_stack/maps/generated/city_depthscan_full_z80_res4.png",
+      "debug_path": "astar_stack/maps/generated/city_depthscan_full_z80_res4.debug.png"
+    },
+    {
+      "layer_id": "city_depthscan_full_z100_res4_preview",
+      "source_layer_id": "city_depthscan_full_z100_res4",
+      "kind": "occupancy_preview_binary",
+      "altitude_m": 100.0,
+      "bounds_world_xy_m": {
+        "x_min": -240.0,
+        "x_max": 340.0,
+        "y_min": -240.0,
+        "y_max": 240.0
+      },
+      "path": "astar_stack/maps/generated/city_depthscan_full_z100_res4.png",
+      "debug_path": "astar_stack/maps/generated/city_depthscan_full_z100_res4.debug.png"
+    },
+    {
+      "layer_id": "city_environ_height_composite",
+      "kind": "height_obstacle_composite",
+      "altitude_m": null,
+      "altitudes_m": [
+        40.0,
+        60.0,
+        80.0,
+        100.0
+      ],
+      "bounds_world_xy_m": {
+        "x_min": -240.0,
+        "x_max": 340.0,
+        "y_min": -240.0,
+        "y_max": 240.0
+      },
+      "path": "planning_foundation/data/derived/city_environ_height_composite.png",
+      "meta_path": "planning_foundation/data/derived/city_environ_height_composite.meta.json",
+      "debug_path": null
+    }
+  ],
+  "semantic_layers": [
+    {
+      "layer_id": "city_environ_semantics_seed",
+      "path": "planning_foundation/data/annotations/city_environ_semantics.seed.json",
+      "schema_name": "site_annotations",
+      "status": "seed"
+    }
+  ],
+  "site_annotation_paths": [
+    "planning_foundation/data/annotations/city_environ_sites.seed.json",
+    "planning_foundation/data/annotations/city_environ_semantics.seed.json"
+  ]
+}
